@@ -1,5 +1,6 @@
 # What is amnotbot?
-Amnotbot aims to be a simple extendible IRC bot.
+![logo](http://i32.photobucket.com/albums/d12/phreadom/DSCF3252.jpg)
+Amnotbot aims to be a simple extendible IRC bot. 
 
 ## Features
 
