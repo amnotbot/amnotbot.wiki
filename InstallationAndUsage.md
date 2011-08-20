@@ -13,9 +13,9 @@ The configuration files are the following:
 
 * amnotbot.config: it is the main configuration file of the bot. Contains connections and feature settings.
 
-* commands.config: contains all the commands available to the bot. You can configure the command triggers here or enable and disable commands by prepending the _#_ character to the line.
+* commands.config: contains all the commands available to the bot. You can configure the command triggers here and enable or disable commands by prepending the **#** character to the line. The syntax is _CommandName = trigger_.
 
-* tasks.config: lists the available tasks the bot runs periodically. Here you can configure the periods in which the bot runs the tasks. Also you can enable and disable the tasks by prepending the _#_ character to the line.
+* tasks.config: lists the available tasks the bot runs periodically. Here you can configure the periods in which the bot runs the tasks. Periods are expressed in minutes. Also you can enable or disable the tasks by prepending the **#** character to the line. The syntax is _TaskName = minutes_.
  
 # Usage
 You can run commands by invoking them with the command trigger. The command trigger is defined with the option _command_trigger_ in _amnotbot.config_. For example, to search a term with Google just run:
