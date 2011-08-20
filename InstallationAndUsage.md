@@ -5,7 +5,8 @@ The bot installs its configuration files by simply running it:
 
 This creates a directory called _.amnotbot/_ in your HOME directory that contains the configuration files. In order to customize your connection to IRC and other features of the bot, it is necessary to edit the file _.amnotbot/amnotbot.config_. Once you have configured your connection settings, you can restart the bot by running:
 
-`$ java -jar amnotbot-version.jar` 
+1. Hit `CTRL-C` to kill the previous instance of the bot.
+2. Run the bot again: `$ java -jar amnotbot-version.jar` 
 
 # Configuration files
 The configuration files are the following:
