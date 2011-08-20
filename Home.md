@@ -24,6 +24,11 @@ Amnotbot aims to be a simple extendible IRC bot.
 ## Chat
 Channel ##subsystem on irc.freenode.net.
 
+## Getting Started
+You can find a basic installation and usage document about the bot here:
+
+* [Installation and Usage](https://github.com/amnotbot/amnotbot/wiki/InstallationAndUsage)
+
 ## Authors
 
 * Jimmy Mitchener <jcm@packetpan.org>
