@@ -1,0 +1,25 @@
+# Installation
+The bot installs its configuration files by simply running it:
+
+`$ java -jar amnotbot-version.jar`
+
+This creates a directory called _.amnotbot/_ in your HOME directory that contains the configuration files. In order to customize your connection to IRC and other features of the bot, it is necessary to edit the file _.amnotbot/amnotbot.config_. Once you have configured your connection settings, you can restart the bot by running:
+
+`$ java -jar amnotbot-version.jar` 
+
+# Configuration files
+The configuration files are the following:
+
+* amnotbot.config: it is the main configuration file of the bot. Contains connections and feature settings.
+
+* commands.config: contains all the commands available to the bot. You can configure the command triggers here or enable and disable commands by prepending the _#_ character to the line.
+
+* tasks.config: lists the available tasks the bot runs periodically. Here you can configure the periods in which the bot runs the tasks. Also you can enable and disable the tasks by prepending the _#_ character to the line.
+ 
+# Usage
+You can run commands by invoking them with the command trigger. The command trigger is defined with the option _command_trigger_ in _amnotbot.config_. For example, to search a term with Google just run:
+`!g search_term`.
+
+
+
+
