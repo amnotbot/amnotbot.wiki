@@ -12,6 +12,7 @@ Amnotbot aims to be a simple extendible IRC bot.
 * Random user quotes.
 * Meteorological information.
 * Flood protection.
+* Github commit notifications.
 
 ## Getting Started
 You can find a basic installation and usage document about the bot here:
