@@ -13,6 +13,7 @@ Amnotbot aims to be a simple extendible IRC bot.
 * Meteorological information.
 * Flood protection.
 * Github commit notifications.
+* DuckDuckGo word definition.
 
 ## Getting Started
 You can find a basic installation and usage document about the bot here:
