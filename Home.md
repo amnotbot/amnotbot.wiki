@@ -4,6 +4,7 @@ Amnotbot aims to be a simple extendible IRC bot.
 
 ## Features
 
+* IRC and XMPP (gtalk, jabber) protocols. 
 * Google web, news, blog, books, patent and video search.
 * Twitter support: can follow users.
 * Delicious bookmarks integration: any link posted in the channel is posted to delicious.
