@@ -20,6 +20,7 @@ The configuration files are the following:
 # Usage
 You can run commands by invoking them with the command trigger. The command trigger is defined with the option _command_trigger_ in _amnotbot.config_. For example, to search a term with Google just run:
 `!g search_term`.
+Also, you can request help by specifying twice the command trigger. For example, `!!`. To obtain the help of a command, prepend the command trigger to it twice. For example, `!!g`.
 
 # Statistics 
 In order to create the databases that hold different statistics about the channel it is necessary to use the bot stats generator that can be at: https://github.com/amnotbot/amnotbot-stats-generator.
