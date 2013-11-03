@@ -15,7 +15,7 @@ The configuration files are the following:
 * tasks.config: lists the available tasks the bot runs periodically. Here you can configure the periods in which the bot runs the tasks. Periods are expressed in minutes. Also you can enable or disable the tasks by prepending the **#** character to the line. The syntax is _TaskName = minutes_.
  
 # Usage
-You can run commands by invoking them with the command trigger. The command trigger is defined with the option _command_trigger_ in _amnotbot.config_. For example, to search a term with Google just run:
+You can run commands by invoking them with the command trigger. The command trigger is defined with the option `command_trigger` in _amnotbot.config_. For example, to search a term with Google just run:
 `!g search_term`.
 Also, you can request help by specifying twice the command trigger. For example, `!!`. To obtain the help of a command, prepend the command trigger to it twice. For example, `!!g`.
 
